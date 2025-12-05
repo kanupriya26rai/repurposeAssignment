@@ -1,0 +1,14 @@
+[
+    {
+        "item": "banana",
+        "quantity": 5
+    },
+    {
+        "item": "fish",
+        "quantity": 10
+    },
+    {
+        "item": "lettuce",
+        "quantity": 3
+    }
+]
